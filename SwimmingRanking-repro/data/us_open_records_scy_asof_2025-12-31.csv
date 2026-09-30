@@ -1,0 +1,29 @@
+course,gender,event,distance,stroke,time_display,time_seconds,swimmer,nationality,team,meet,record_date,date_display,location,record_notes,same_as_american_record
+SCY,men,50 free,50,freestyle,17.63,17.63,Caeleb Dressel,,Florida Gators,2018 NCAA Division I Championships,2018-03-22,"March 22, 2018",Minneapolis,,True
+SCY,men,100 free,100,freestyle,39.83,39.83,Jordan Crooks,Cayman Islands,Tennessee Volunteers,2025 NCAA Division I Championships (p),2025-03-29,"March 29, 2025","Federal Way, Washington",,False
+SCY,men,200 free,200,freestyle,1:28.33,88.33,Luke Hobson,,Texas Longhorns,2025 NCAA Division I Championships,2025-03-29,"March 29, 2025","Federal Way, Washington",,True
+SCY,men,500 free,500,freestyle,4:02.31,242.31,Léon Marchand,France,Arizona State Sun Devils,2024 NCAA Division I Championships,2024-03-28,"March 28, 2024","Indianapolis, Indiana",,False
+SCY,men,1000 free,1000,freestyle,8:33.93,513.93,Clark Smith,,Texas Longhorns,2015 Texas Hall of Fame Invite,2015-12-06,"December 6, 2015","Austin, Texas",,True
+SCY,men,1650 free,1650,freestyle,14:12.08,852.08,Bobby Finke,,Florida Gators,2020 SEC Championships,2020-02-22,"February 22, 2020","Auburn, Alabama",,True
+SCY,men,100 back,100,backstroke,43.20,43.2,Hubert Kós,Hungary,Texas Longhorns,2025 NCAA Division I Championships,2025-03-28,"March 28, 2025","Federal Way, Washington",,False
+SCY,men,200 back,200,backstroke,1:34.21,94.21,Hubert Kós,Hungary,Texas Longhorns,2025 NCAA Division I Championships,2025-03-29,"March 29, 2025","Federal Way, Washington",,False
+SCY,men,100 breast,100,breaststroke,49.51,49.51,Julian Smith,,Florida Gators,2025 SEC Championships,2025-02-21,"February 21, 2025","Athens, Georgia",,True
+SCY,men,200 breast,200,breaststroke,1:46.35,106.35,Léon Marchand,France,Arizona State Sun Devils,2024 NCAA Division I Championships,2024-03-30,"March 30, 2024",Indianapolis,,False
+SCY,men,100 fly,100,butterfly,42.80,42.8,Caeleb Dressel,,Florida Gators,2018 NCAA Division I Championships,2018-03-23,"March 23, 2018",Minneapolis,,True
+SCY,men,200 fly,200,butterfly,1:36.41,96.41,Luca Urlando,,Georgia Bulldogs,2025 Georgia Fall Invitational,2025-11-21,"November 21st, 2025","Athens, Georgia",,True
+SCY,men,200 IM,200,individual medley,1:36.34,96.34,Léon Marchand,France,Arizona State Sun Devils,2023 NCAA Division I Championships,2023-03-23,"March 23, 2023",Minneapolis,,False
+SCY,men,400 IM,400,individual medley,3:28.82,208.82,Léon Marchand,France,Arizona State Sun Devils,2023 NCAA Division I Championships,2023-03-24,"March 24, 2023",Minneapolis,,False
+SCY,women,50 free,50,freestyle,20.37,20.37,Gretchen Walsh,,Virginia Cavaliers,2024 NCAA Division I Championships,2024-03-21,"March 21, 2024","Athens, Georgia","record equalled by Gretchen Walsh on March 20, 2025 (2025 NCAA Division I Championships (r))",True
+SCY,women,100 free,100,freestyle,44.71,44.71,Gretchen Walsh,,Virginia Cavaliers,2025 NCAA Division I Championships,2025-03-22,"March 22, 2025","Federal Way, Washington",,True
+SCY,women,200 free,200,freestyle,1:39.10,99.1,Missy Franklin,,California Golden Bears,2015 NCAA Division I Championships,2015-03-20,"March 20, 2015","Greensboro, North Carolina",,True
+SCY,women,500 free,500,freestyle,4:24.06,264.06,Katie Ledecky,,Stanford Cardinal,2017 NCAA Division I Championships,2017-03-16,"March 16, 2017","Indianapolis, Indiana",,True
+SCY,women,1000 free,1000,freestyle,8:59.65,539.65,Katie Ledecky,,Nation's Capital,2015 Nation's Capital Swim Club Invite,2015-12-13,"December 13, 2015","College Park, Maryland",,True
+SCY,women,1650 free,1650,freestyle,14:59.62,899.62,Katie Ledecky,,Gator Swim Club,2025 Katie Ledecky Invitational,2025-12-14,"December 14, 2025","College Park, Maryland",,True
+SCY,women,100 back,100,backstroke,48.10,48.1,Gretchen Walsh,,Virginia Cavaliers,2024 ACC Championships,2024-02-23,"February 23, 2024","Greensboro, North Carolina",,True
+SCY,women,200 back,200,backstroke,1:46.82,106.82,Claire Curzan,,Virginia Cavaliers,2025 NCAA Division I Championships,2025-03-22,"March 22, 2025","Federal Way, Washington",,True
+SCY,women,100 breast,100,breaststroke,55.73,55.73,Lilly King,,Indiana Hoosiers,2019 NCAA Division I Championships,2019-03-22,"March 22, 2019","Austin, Texas",,True
+SCY,women,200 breast,200,breaststroke,2:01.29,121.29,Kate Douglass,,Virginia Cavaliers,2023 NCAA Division I Championships,2023-03-18,"March 18, 2023","Knoxville, Tennessee",,True
+SCY,women,100 fly,100,butterfly,46.97,46.97,Gretchen Walsh,,Virginia Cavaliers,2025 NCAA Division I Championships,2025-03-21,"March 21, 2025","Federal Way, Washington",,True
+SCY,women,200 fly,200,butterfly,1:48.33,108.33,Regan Smith,,Arizona State Sun Devils,Arizona State vs. NC State Dual Meet,2023-10-21,"October 21, 2023","Tempe, Arizona",,True
+SCY,women,200 IM,200,individual medley,1:48.37,108.37,Kate Douglass,,Virginia Cavaliers,2023 NCAA Division I Championships,2023-03-16,"March 16, 2023","Knoxville, Tennessee",,True
+SCY,women,400 IM,400,individual medley,3:54.60,234.6,Ella Eastin,,Stanford Cardinal,2018 NCAA Division I Championships,2018-03-16,"March 16, 2018","Columbus, Ohio",,True
